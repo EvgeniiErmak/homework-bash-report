@@ -1,0 +1,8 @@
+*.conf
+.msmtprc
+webreport.conf
+*.log
+state/
+reports/
+*.pos
+*.lock
